@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-guided-vessel-prediction"
+version = "0.1.0"
+description = "Evidence-guided vessel trajectory prediction on EnvShip Track A"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "torch>=2.5"]
+
+[tool.setuptools.packages.find]
+include = ["vessel_prediction*"]
+
+[tool.setuptools.package-data]
+"vessel_prediction.models.itransformer_reference" = ["LICENSE", "provenance.json"]

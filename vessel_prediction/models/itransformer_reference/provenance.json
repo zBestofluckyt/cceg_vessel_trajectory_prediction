@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/thuml/iTransformer",
+  "commit": "c2426e68ca13f74aaec08045c5c724d8ad328124",
+  "paper": "https://arxiv.org/abs/2310.06625",
+  "license": "MIT",
+  "extraction": "Selected class definitions copied without changes; imports flattened to avoid unused attention variants and optional dependencies.",
+  "files": {
+    "utils/masking.py": {
+      "sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+      "class_sha256": {
+        "TriangularCausalMask": "8c997958896bfc5edf692732c3f5d8714b2b20a4708564b577a20d826b26268c"
+      }
+    },
+    "layers/SelfAttention_Family.py": {
+      "sha256": "38ac67428d528b8e145e4944ca059b40629a8446c891142602d5aaadc38dfd9e",
+      "class_sha256": {
+        "FullAttention": "c9e0f585e988783d03c1f220ed920933ef8a2e7858c9e2c972f591529854062f",
+        "AttentionLayer": "2b08ac998e1d621c8124fa9adcc967ac601465382d0280564dec17d60ffd6d12"
+      }
+    },
+    "layers/Transformer_EncDec.py": {
+      "sha256": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02",
+      "class_sha256": {
+        "EncoderLayer": "0725b0ed26a8992d123a44d485f8b7ba6b6eab710cbe06c8da99519cc626812b",
+        "Encoder": "f89962f089ad4276a7716b884af8d096bde4b598eec4a89825aa7d39ee612903"
+      }
+    },
+    "layers/Embed.py": {
+      "sha256": "2de7e5049a696d320a23a8bdb6e08e823cf7fa3f246a0a49555fcd729c5c8398",
+      "class_sha256": {
+        "DataEmbedding_inverted": "39b0935e7186128970cea48215c31f2c05fab61b2ad2ac8b3dedfa3eccf5feb5"
+      }
+    },
+    "model/iTransformer.py": {
+      "sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db",
+      "class_sha256": {
+        "Model": "d3c5fe485b6f86eba571663f912ade19c34aae8ebc402c2c3257e7e73160d184"
+      }
+    }
+  }
+}
